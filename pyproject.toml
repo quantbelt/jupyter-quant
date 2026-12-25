@@ -63,7 +63,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-sk-util = ["skfolio==1.17.1", "sktime==0.40.1"]
+sk-util = ["skfolio==1.17.11", "sktime==0.40.1"]
 bayes = [
     "arviz==1.4.0",
     "bambi==0.22.0",
