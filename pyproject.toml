@@ -43,7 +43,7 @@ dependencies = [
     "pip==26.3.1",
     "vollib==1.0.11",
     "py_vollib_vectorized==1.0.0",
-    "pyarrow==26.0.1",
+    "pyarrow==27.0.0",
     "pyfolio-reloaded==0.10.3",
     "pykalman==0.11.2",
     "PyPortfolioOpt==1.6.0",
